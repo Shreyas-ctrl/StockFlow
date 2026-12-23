@@ -35,8 +35,8 @@ PyYAML==6.0.3
 ruff==0.17.1
 SQLAlchemy==2.1.5
 starlette==1.8.0
-# Editable Git install with no remote (stockflow-backend==0.1.0)
--e c:\users\shreyas bibhuty\desktop\projects\stockflow\backend
+# The application itself is copied into the image / run from backend/,
+# so it must not be listed as an editable install here.
 typing-inspection==0.4.4
 typing_extensions==4.16.0
 tzdata==2026.5
