@@ -6,6 +6,22 @@ portfolio/interview project with an emphasis on **transactional correctness**:
 row-level locking, race-condition tests, an append-only stock ledger, and a
 database-enforced order state machine.
 
+## Screenshots
+
+![StockFlow dashboard](docs/screenshots/02-dashboard.png)
+
+<details>
+<summary>More screenshots — login, products, warehouses, inventory, movements, orders, users, order detail</summary>
+
+| | |
+|---|---|
+| **Login** ![Login](docs/screenshots/01-login.png) | **Products** ![Products](docs/screenshots/03-products.png) |
+| **Warehouses** ![Warehouses](docs/screenshots/04-warehouses.png) | **Inventory** ![Inventory](docs/screenshots/05-inventory.png) |
+| **Movements** ![Movements](docs/screenshots/06-movements.png) | **Orders** ![Orders](docs/screenshots/07-orders.png) |
+| **Users** ![Users](docs/screenshots/08-users.png) | **Order detail** ![Order detail](docs/screenshots/09-order-detail.png) |
+
+</details>
+
 ## Feature highlights
 
 - **Inventory that never lies**: one balances table + an append-only movement ledger;
